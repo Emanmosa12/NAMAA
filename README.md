@@ -60,7 +60,7 @@ NAMAA/
 ├── tfidf_vectorizer.pkl
 ├── requirements.txt
 └── README.md
-
+```
 
 ## 🚀 Live Demo
 
